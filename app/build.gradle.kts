@@ -75,6 +75,8 @@ dependencies {
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.ui:ui-tooling-preview")
     debugImplementation("androidx.compose.ui:ui-tooling")
+    // Icons extended for nicer UI
+    implementation("androidx.compose.material:material-icons-extended:1.7.5")
 
     // Activity & Navigation
     implementation("androidx.activity:activity-compose:1.9.3")
@@ -112,6 +114,10 @@ dependencies {
     implementation(platform("com.google.firebase:firebase-bom:32.7.0"))
     implementation("com.google.firebase:firebase-auth-ktx")
     implementation("com.google.firebase:firebase-firestore-ktx")
+
+    // UI polish: Lottie animations and placeholders
+    implementation("com.airbnb.android:lottie-compose:6.5.0")
+    implementation("com.google.accompanist:accompanist-placeholder-material:0.34.0")
 
     // Testing
     testImplementation("junit:junit:4.13.2")
